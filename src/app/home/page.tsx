@@ -113,7 +113,7 @@ export default function HomeContent() {
 
           <TypeAnimation
             sequence={[
-              "Junior Frontend Developer",
+              "Frontend Developer",
               2000,
               "Technical Writer",
               2000,
